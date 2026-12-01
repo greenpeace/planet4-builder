@@ -9,8 +9,8 @@ ENV \
     WP_SET_OPTIONS_ON_BOOT=false
 
 RUN rm -fr "${SOURCE_PATH}/public" && \
-    groupadd -r -g 1000 app && \
-    useradd -r -s /usr/sbin/nologin -u 1000 -g 1000 app && \
+    groupadd -r -g 1001 app && \
+    useradd -r -s /usr/sbin/nologin -u 1001 -g 1001 app && \
     rm -f /app/bin/add_user.sh && \
     rm -f /app/bin/checkout.sh
 
